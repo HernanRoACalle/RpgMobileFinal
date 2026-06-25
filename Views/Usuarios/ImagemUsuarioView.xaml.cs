@@ -1,0 +1,16 @@
+using ApiRpgEtec.ViewModels.Usuarios;
+
+namespace ApiRpgEtec.Views.Usuarios;
+
+public partial class ImagemUsuarioView : ContentPage
+{
+	ImagemUsuarioViewModel viewModel;
+	public ImagemUsuarioView()
+	{
+		InitializeComponent();
+
+		viewModel = new ImagemUsuarioViewModel();
+		Title = "Imagem do Usuário";
+		BindingContext = viewModel;
+	}
+}
